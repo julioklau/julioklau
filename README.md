@@ -16,13 +16,11 @@ Each project helps me grow, and reflects the kind of thoughtful, practical work 
 
 ## 🧠 Projects
 
-### 🔹 Prompt Gallery
+### 🔹 [Prompt Gallery](https://github.com/julioklau/llm-playground/tree/main/prompt_gallery)
 A simple playground for experimenting with LLM prompts and API integrations, focused on showcasing a lightweight, hands-on approach without overengineering.  
-🔗 [View on GitHub](https://github.com/julioklau/llm-playground/tree/main/prompt_gallery)
 
-### 🔹 News Topic Classifier *(in progress)*
+### 🔹 [News Topic Classifier *(in progress)*](https://github.com/julioklau/ds-projects/tree/feature/news-topic-classifier/news_topic_classifier)
 Classifies news articles extracted via API (respecting robots.txt) into custom categories using a full pipeline: data fetching, preprocessing, embeddings (Bag-of-Words, TF-IDF, etc.), and training classifiers. Built with **Poetry**, **Kedro**, and **MLflow** to ensure modularity, traceability, and reproducibility. 
-🔗 [View on GitHub](https://github.com/julioklau/ds-projects/tree/feature/news-topic-classifier/news_topic_classifier)
 
 ## 📚 Upcoming Projects
 
